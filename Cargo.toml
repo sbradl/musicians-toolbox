@@ -23,13 +23,13 @@ mt-library = { path = "contexts/library" }
 mt-tabfinder-application = { path = "apps/tabfinder/application" }
 mt-tabfinder-presentation = { path = "apps/tabfinder/presentation" }
 mt-tabfinder-fs = { path = "apps/tabfinder/adapters/fs" }
-uniffi = "0.32.2"
+uniffi = "0.33.0"
 percent-encoding = "2.3.2"
 fluent-bundle = "0.16.0"
 unic-langid = "0.9.6"
 rawzip = "0.5.2"
 miniz_oxide = "0.9.1"
-quick-xml = { version = "0.42.0", default-features = false }
+quick-xml = { version = "0.43.0", default-features = false }
 
 [workspace.lints.rust]
 rust_2018_idioms = { level = "warn", priority = -1 }

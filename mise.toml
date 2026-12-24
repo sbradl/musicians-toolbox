@@ -1,0 +1,11 @@
+monorepo_root = true
+
+[monorepo]
+config_roots = ["tab-finder"]
+
+[tools]
+dotnet = "11.0.101"
+
+[tasks.build]
+description = "Build all applications"
+depends = ["//...:build"]

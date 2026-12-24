@@ -1,0 +1,7 @@
+[tasks.build]
+description = "Build Tab Finder"
+run = "dotnet build"
+
+[tasks.start]
+description = "Start Tab Finder"
+run = "dotnet run"

@@ -1,0 +1,7 @@
+.claude/
+.gradle/
+.kotlin/
+bin/
+build/
+kls_database.db
+obj/
